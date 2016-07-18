@@ -1,6 +1,6 @@
 add insert the Exile.Map\config.cpp
 
-`
+
  class CfgAdminToolkitCustomMod {
     AdminToolkit_MenuTitle[] = {"Players", "Vehicles", "Weapons", "Custom", "Others", "Items"}; //not working??
     AdminToolkit_ModEnable = "exile";
@@ -11,4 +11,3 @@ add insert the Exile.Map\config.cpp
     AdminToolkit_Mod_Other = "atk\AdminToolkit_Other_Exile.sqf";
     AdminToolkit_Mod_Items = "atk\AdminToolkit_Items_Exile.sqf";
  };
-`
