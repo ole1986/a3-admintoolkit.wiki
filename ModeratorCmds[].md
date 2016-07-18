@@ -1,0 +1,34 @@
+		ModeratorCmds[] = {
+			//standart
+			"login",
+			"kickplayer",
+			"banplayer", 
+			"getplayers", 
+			"tp2pos", 
+			"tp2player", 
+			"tpplayer", 
+			"getammo", 
+			"getweapon", 
+			"getvehicle", 
+			"givevehicle", 
+			"godmodeoff", 
+			"godmodeon", 
+			"specplayer", 
+			"specstop", 
+			"build",
+			"buildremove",
+			"buildpersistent",
+			"buildinfopersistent",
+			"clearpersistent",
+			"savepersistent",
+			"buildabort"
+			//exile modification 
+			"exile_getvehicle",
+			"exile_repvehicle",
+			"exile_delvehicle",
+			"exile_destvehicle",
+			"exile_getmoney",
+			"exile_getheal",
+			"exile_getscore",
+			"exile_kill"
+		};
