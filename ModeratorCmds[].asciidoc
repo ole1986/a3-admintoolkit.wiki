@@ -4,6 +4,7 @@
 			"kickplayer",
 			"banplayer", 
 			"getplayers", 
+                        "getposplayer",
 			"tp2pos", 
 			"tp2player", 
 			"tpplayer", 
