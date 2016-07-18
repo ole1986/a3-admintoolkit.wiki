@@ -94,5 +94,5 @@
 			_tmp = floor (_tmp + _params);
 			_playerObject setVariable ["ExileScore", _tmp];
 			format["setAccountScore:%1:%2", _tmp, (getPlayerUID _playerObject)] call ExileServer_system_database_query_fireAndForget;
-			[_playerObject, "toastRequest", ["SuccessTitleOnly", [format["Respect %1 added!", _params]  ]]] call ExileServer_system_network_send_to;
+			[_playerObject, "freeResponse", [str _params]] call ExileServer_system_network_send_to;
 		};
